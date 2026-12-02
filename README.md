@@ -1449,14 +1449,15 @@ Happy weekend 🏝🎉
 
 
 
+
 ## 🌤️ Today's Weather Forecast in My Hometown
 
 <table style='border-collapse: collapse; width: 100%; text-align: center;'>
-<tr><th>Hour</th><td>16:00</td><td>19:00</td><td>22:00</td><td>01:00</td><td>04:00</td><td>07:00</td><td>10:00</td><td>13:00</td></tr>
-<tr><th>Weather</th><td><img src='https://openweathermap.org/img/wn/04d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/10n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/10n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/10d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/10d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/10d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td></tr>
-<tr><th>Condition</th><td>overcast clouds</td><td>overcast clouds</td><td>overcast clouds</td><td>light rain</td><td>light rain</td><td>light rain</td><td>light rain</td><td>light rain</td></tr>
-<tr><th>Temperature</th><td>23°C</td><td>24°C</td><td>23°C</td><td>23°C</td><td>23°C</td><td>23°C</td><td>26°C</td><td>28°C</td></tr>
-<tr><th>Humidity</th><td><p>81%</p><p>Too Humid</p></td><td><p>81%</p><p>Too Humid</p></td><td><p>89%</p><p>Too Humid</p></td><td><p>90%</p><p>Too Humid</p></td><td><p>90%</p><p>Too Humid</p></td><td><p>91%</p><p>Too Humid</p></td><td><p>77%</p><p>Too Humid</p></td><td><p>67%</p><p>Safe</p></td></tr>
-<tr><th>Rain Probability</th><td>14%</td><td>6%</td><td>0%</td><td>22%</td><td>86%</td><td>96%</td><td>100%</td><td>100%</td></tr>
-<tr><th>Wind</th><td>1.41 kph</td><td>2.86 kph</td><td>2.61 kph</td><td>2.04 kph</td><td>2.55 kph</td><td>1.59 kph</td><td>2.15 kph</td><td>3.45 kph</td></tr>
+<tr><th>Hour</th><td>13:00</td><td>16:00</td><td>19:00</td><td>22:00</td><td>01:00</td><td>04:00</td><td>07:00</td><td>10:00</td></tr>
+<tr><th>Weather</th><td><img src='https://openweathermap.org/img/wn/10d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/10d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/10n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/10d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/10d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td></tr>
+<tr><th>Condition</th><td>light rain</td><td>light rain</td><td>light rain</td><td>overcast clouds</td><td>overcast clouds</td><td>overcast clouds</td><td>light rain</td><td>light rain</td></tr>
+<tr><th>Temperature</th><td>25°C</td><td>26°C</td><td>25°C</td><td>24°C</td><td>23°C</td><td>23°C</td><td>23°C</td><td>25°C</td></tr>
+<tr><th>Humidity</th><td><p>74%</p><p>Too Humid</p></td><td><p>72%</p><p>Too Humid</p></td><td><p>79%</p><p>Too Humid</p></td><td><p>88%</p><p>Too Humid</p></td><td><p>91%</p><p>Too Humid</p></td><td><p>91%</p><p>Too Humid</p></td><td><p>89%</p><p>Too Humid</p></td><td><p>75%</p><p>Too Humid</p></td></tr>
+<tr><th>Rain Probability</th><td>30%</td><td>31%</td><td>49%</td><td>5%</td><td>0%</td><td>35%</td><td>31%</td><td>30%</td></tr>
+<tr><th>Wind</th><td>2.91 kph</td><td>3.32 kph</td><td>4.12 kph</td><td>3.44 kph</td><td>2.46 kph</td><td>2.43 kph</td><td>1.93 kph</td><td>3.08 kph</td></tr>
 </table>
