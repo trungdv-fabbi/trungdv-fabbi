@@ -1452,14 +1452,15 @@ Happy weekend 🏝🎉
 
 
 
+
 ## 🌤️ Today's Weather Forecast in My Hometown
 
 <table style='border-collapse: collapse; width: 100%; text-align: center;'>
-<tr><th>Hour</th><td>16:00</td><td>19:00</td><td>22:00</td><td>01:00</td><td>04:00</td><td>07:00</td><td>10:00</td><td>13:00</td></tr>
-<tr><th>Weather</th><td><img src='https://openweathermap.org/img/wn/04d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/02n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/02n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td></tr>
-<tr><th>Condition</th><td>broken clouds</td><td>broken clouds</td><td>few clouds</td><td>few clouds</td><td>overcast clouds</td><td>overcast clouds</td><td>overcast clouds</td><td>broken clouds</td></tr>
-<tr><th>Temperature</th><td>29°C</td><td>27°C</td><td>24°C</td><td>23°C</td><td>22°C</td><td>22°C</td><td>27°C</td><td>31°C</td></tr>
-<tr><th>Humidity</th><td><p>61%</p><p>Safe</p></td><td><p>70%</p><p>Too Humid</p></td><td><p>86%</p><p>Too Humid</p></td><td><p>92%</p><p>Too Humid</p></td><td><p>96%</p><p>Too Humid</p></td><td><p>93%</p><p>Too Humid</p></td><td><p>68%</p><p>Safe</p></td><td><p>52%</p><p>Safe</p></td></tr>
+<tr><th>Hour</th><td>01:00</td><td>04:00</td><td>07:00</td><td>10:00</td><td>13:00</td><td>16:00</td><td>19:00</td><td>22:00</td></tr>
+<tr><th>Weather</th><td><img src='https://openweathermap.org/img/wn/04n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04d.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td><td><img src='https://openweathermap.org/img/wn/04n.png' alt='Weather icon' style='width: 50px; height: 50px;'></td></tr>
+<tr><th>Condition</th><td>broken clouds</td><td>broken clouds</td><td>overcast clouds</td><td>overcast clouds</td><td>broken clouds</td><td>overcast clouds</td><td>overcast clouds</td><td>broken clouds</td></tr>
+<tr><th>Temperature</th><td>24°C</td><td>24°C</td><td>23°C</td><td>27°C</td><td>31°C</td><td>31°C</td><td>26°C</td><td>24°C</td></tr>
+<tr><th>Humidity</th><td><p>88%</p><p>Too Humid</p></td><td><p>90%</p><p>Too Humid</p></td><td><p>92%</p><p>Too Humid</p></td><td><p>68%</p><p>Safe</p></td><td><p>52%</p><p>Safe</p></td><td><p>53%</p><p>Safe</p></td><td><p>75%</p><p>Too Humid</p></td><td><p>85%</p><p>Too Humid</p></td></tr>
 <tr><th>Rain Probability</th><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr>
-<tr><th>Wind</th><td>3.96 kph</td><td>4.85 kph</td><td>3.13 kph</td><td>3.18 kph</td><td>2.53 kph</td><td>2.14 kph</td><td>3.8 kph</td><td>4.29 kph</td></tr>
+<tr><th>Wind</th><td>3.07 kph</td><td>2.64 kph</td><td>1.96 kph</td><td>3.41 kph</td><td>4.24 kph</td><td>4.94 kph</td><td>5.48 kph</td><td>4.98 kph</td></tr>
 </table>
